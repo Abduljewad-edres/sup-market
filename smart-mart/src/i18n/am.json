@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "መነሻ", "products": "ምርቶች", "categories": "ምድቦች",
+    "offers": "ቅናሾች", "about": "ስለ እኛ", "contact": "ያግኙን",
+    "cart": "ጋሪ", "wishlist": "ዝርዝር", "faq": "ጥያቄዎች", "reviews": "ግምገማዎች"
+  },
+  "hero": {
+    "title": "ትኩስ ግሮሰሪ እስከ ደጅዎ",
+    "subtitle": "ከሺዎች ጥራት ያላቸው ምርቶች በምርጥ ዋጋ ይግዙ።",
+    "shopNow": "አሁን ይሸምቱ", "viewOffers": "ቅናሾችን ይመልከቱ"
+  },
+  "common": {
+    "addToCart": "ወደ ጋሪ ጨምር", "viewDetails": "ዝርዝር ይመልከቱ", "search": "ፈልግ",
+    "loading": "እየጫነ...", "noResults": "ምንም ውጤት አልተገኘም", "price": "ዋጋ",
+    "discount": "ቅናሽ", "rating": "ደረጃ", "stock": "በክምችት ውስጥ",
+    "outOfStock": "ክምችት አልቋል", "qty": "መጠን", "remove": "አስወግድ",
+    "checkout": "ክፍያ", "total": "ጠቅላላ", "continueShopping": "ግዢ ቀጥል",
+    "emptyCart": "ጋሪዎ ባዶ ነው", "addWishlist": "ወደ ዝርዝር ጨምር",
+    "removeWishlist": "ከዝርዝር አስወግድ", "off": "ቅናሽ", "featured": "ተለይቶ የቀረበ",
+    "todaysDeal": "የዛሬ ቅናሽ", "viewAll": "ሁሉንም ይመልከቱ", "backToTop": "ወደ ላይ",
+    "darkMode": "ጨለማ ሁነታ", "lightMode": "ብርሃን ሁነታ", "language": "ቋንቋ",
+    "submit": "አስገባ", "cancel": "ይቅር", "save": "አስቀምጥ", "delete": "ሰርዝ",
+    "edit": "አርም", "add": "ጨምር", "update": "አዘምን", "close": "ዝጋ",
+    "status": "ሁኔታ", "date": "ቀን", "name": "ስም", "email": "ኢሜይል",
+    "phone": "ስልክ", "address": "አድራሻ", "notes": "ማስታወሻ",
+    "paymentMethod": "የክፍያ ዘዴ", "orderPlaced": "ትዕዛዝ በተሳካ ሁኔታ ተቀምጧል!",
+    "required": "ይህ መስክ ያስፈልጋል"
+  },
+  "footer": {
+    "rights": "መብቱ በሕግ የተጠበቀ ነው።", "quickLinks": "ፈጣን አገናኞች",
+    "contact": "ያግኙን", "newsletter": "ዜና ደብዳቤ",
+    "newsletterText": "ለልዩ ቅናሾችና ዝማኔዎች ይመዝገቡ።",
+    "subscribe": "ይመዝገቡ", "emailPlaceholder": "የኢሜይል አድራሻዎ"
+  }
+}

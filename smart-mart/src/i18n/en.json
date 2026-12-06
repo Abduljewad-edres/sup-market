@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Home", "products": "Products", "categories": "Categories",
+    "offers": "Offers", "about": "About", "contact": "Contact",
+    "cart": "Cart", "wishlist": "Wishlist", "faq": "FAQ", "reviews": "Reviews"
+  },
+  "hero": {
+    "title": "Fresh Groceries Delivered to Your Door",
+    "subtitle": "Shop from thousands of quality products at the best prices.",
+    "shopNow": "Shop Now", "viewOffers": "View Offers"
+  },
+  "common": {
+    "addToCart": "Add to Cart", "viewDetails": "View Details", "search": "Search",
+    "loading": "Loading...", "noResults": "No results found", "price": "Price",
+    "discount": "Discount", "rating": "Rating", "stock": "In Stock",
+    "outOfStock": "Out of Stock", "qty": "Quantity", "remove": "Remove",
+    "checkout": "Checkout", "total": "Total", "continueShopping": "Continue Shopping",
+    "emptyCart": "Your cart is empty", "addWishlist": "Add to Wishlist",
+    "removeWishlist": "Remove from Wishlist", "off": "OFF", "featured": "Featured",
+    "todaysDeal": "Today's Deal", "viewAll": "View All", "backToTop": "Back to Top",
+    "darkMode": "Dark Mode", "lightMode": "Light Mode", "language": "Language",
+    "submit": "Submit", "cancel": "Cancel", "save": "Save", "delete": "Delete",
+    "edit": "Edit", "add": "Add", "update": "Update", "close": "Close",
+    "status": "Status", "date": "Date", "name": "Name", "email": "Email",
+    "phone": "Phone", "address": "Address", "notes": "Notes",
+    "paymentMethod": "Payment Method", "orderPlaced": "Order placed successfully!",
+    "required": "This field is required"
+  },
+  "footer": {
+    "rights": "All rights reserved.", "quickLinks": "Quick Links",
+    "contact": "Contact Us", "newsletter": "Newsletter",
+    "newsletterText": "Subscribe for exclusive deals and updates.",
+    "subscribe": "Subscribe", "emailPlaceholder": "Your email address"
+  }
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ORD-001",
+    "customerId": 1,
+    "customerName": "Sarah M.",
+    "phone": "+251911000001",
+    "address": "Bole, Addis Ababa",
+    "items": [{ "productId": 1, "name": "Fresh Apples", "qty": 2, "price": 2.99 }],
+    "total": 5.98,
+    "paymentMethod": "Cash on Delivery",
+    "status": "delivered",
+    "date": "2026-07-28",
+    "notes": ""
+  },
+  {
+    "id": "ORD-002",
+    "customerId": 2,
+    "customerName": "Daniel K.",
+    "phone": "+251911000002",
+    "address": "Kazanchis, Addis Ababa",
+    "items": [
+      { "productId": 3, "name": "Sourdough Bread", "qty": 1, "price": 3.49 },
+      { "productId": 2, "name": "Whole Milk", "qty": 2, "price": 1.49 }
+    ],
+    "total": 6.47,
+    "paymentMethod": "Telebirr",
+    "status": "processing",
+    "date": "2026-07-30",
+    "notes": "Leave at door"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "Fruits & Vegetables", "nameAm": "ፍራፍሬ እና አትክልት", "nameOr": "Mudroo fi Kuduraa", "icon": "🥦", "color": "#22c55e", "count": 45 },
+  { "id": 2, "name": "Dairy", "nameAm": "የወተት ውጤቶች", "nameOr": "Aannaanii", "icon": "🥛", "color": "#3b82f6", "count": 30 },
+  { "id": 3, "name": "Bakery", "nameAm": "ዳቦ ቤት", "nameOr": "Buddeena", "icon": "🍞", "color": "#f59e0b", "count": 20 },
+  { "id": 4, "name": "Beverages", "nameAm": "መጠጦች", "nameOr": "Dhugaatii", "icon": "🥤", "color": "#06b6d4", "count": 38 },
+  { "id": 5, "name": "Snacks", "nameAm": "መክሰስ", "nameOr": "Cunqursaa", "icon": "🍿", "color": "#f97316", "count": 55 },
+  { "id": 6, "name": "Meat & Fish", "nameAm": "ስጋ እና ዓሳ", "nameOr": "Foon fi Qurxummii", "icon": "🥩", "color": "#ef4444", "count": 25 },
+  { "id": 7, "name": "Frozen Foods", "nameAm": "የቀዘቀዙ ምግቦች", "nameOr": "Nyaata qorraa", "icon": "🧊", "color": "#6366f1", "count": 18 },
+  { "id": 8, "name": "Household", "nameAm": "የቤት ውስጥ ዕቃዎች", "nameOr": "Meeshaalee mana", "icon": "🧹", "color": "#8b5cf6", "count": 42 },
+  { "id": 9, "name": "Personal Care", "nameAm": "የግል እንክብካቤ", "nameOr": "Kunuunsaa dhuunfaa", "icon": "🧴", "color": "#ec4899", "count": 33 },
+  { "id": 10, "name": "Baby Products", "nameAm": "የህፃናት ምርቶች", "nameOr": "Meeshaalee daa'imaa", "icon": "🍼", "color": "#14b8a6", "count": 27 }
+]

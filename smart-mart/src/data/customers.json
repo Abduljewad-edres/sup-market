@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Sarah M.", "email": "sarah@example.com", "phone": "+251911000001", "orders": 5, "joined": "2026-01-15" },
+  { "id": 2, "name": "Daniel K.", "email": "daniel@example.com", "phone": "+251911000002", "orders": 3, "joined": "2026-02-20" },
+  { "id": 3, "name": "Meron T.", "email": "meron@example.com", "phone": "+251911000003", "orders": 8, "joined": "2026-03-10" }
+]

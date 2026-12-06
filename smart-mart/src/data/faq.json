@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "question": "How do I place an order?",
+    "questionAm": "እንዴት ትዕዛዝ አስቀምጣለሁ?",
+    "answer": "Browse products, add items to cart, go to checkout, fill your details and confirm your order.",
+    "answerAm": "ምርቶችን ያስሱ፣ ዕቃዎችን ወደ ጋሪ ያክሉ፣ ወደ ክፍያ ይሂዱ፣ ዝርዝሮትዎን ሞልተው ትዕዛዛዎን ያረጋግጡ።"
+  },
+  {
+    "id": 2,
+    "question": "What is the delivery time?",
+    "questionAm": "የማድረሻ ጊዜ ምን ያህል ነው?",
+    "answer": "Standard delivery takes 1-2 business days. Express delivery is available for same-day delivery.",
+    "answerAm": "መደበኛ ደሊቨሪ 1-2 የስራ ቀናት ይወስዳል። ፈጣን ደሊቨሪ ለዚያው ቀን ዝግጁ ነው።"
+  },
+  {
+    "id": 3,
+    "question": "What payment methods are accepted?",
+    "questionAm": "ምን አይነት የክፍያ ዘዴዎች ተቀባይነት አላቸው?",
+    "answer": "We accept cash on delivery, bank transfer, mobile money (Telebirr, CBE Birr) and credit/debit cards.",
+    "answerAm": "ጥሬ ገንዘብ ሲደርስ፣ ባንክ ዝውውር፣ ሞባይል ሞኒ (ቴሌብር፣ ሲቢኢ ብር) እና ክሬዲት/ዴቢት ካርዶች ተቀባይነት አላቸው።"
+  },
+  {
+    "id": 4,
+    "question": "What is your return policy?",
+    "questionAm": "የመመለስ ፖሊሲዎ ምንድን ነው?",
+    "answer": "You can return non-perishable items within 7 days of purchase with original receipt.",
+    "answerAm": "ሊበሰብሱ የማይችሉ ዕቃዎችን ከገዙ ቀን ጀምሮ ባሉ 7 ቀናት ውስጥ ከዋናው 영수증 ጋር መመለስ ይችላሉ።"
+  },
+  {
+    "id": 5,
+    "question": "What are your opening hours?",
+    "questionAm": "የመከፈቻ ሰዓቶቻቹ ምን ናቸው?",
+    "answer": "We are open Monday to Sunday, 7:00 AM to 10:00 PM.",
+    "answerAm": "ከሰኞ እስከ እሁድ ከጠዋቱ 1:00 እስከ ምሽቱ 4:00 ክፍት ነን።"
+  }
+]

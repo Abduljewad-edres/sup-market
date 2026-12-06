@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Mana", "products": "Meeshaalee", "categories": "Gosaalee",
+    "offers": "Gurgurtaa", "about": "Waa'ee keenya", "contact": "Nu quunnamaa",
+    "cart": "Basket", "wishlist": "Fedhii", "faq": "Gaaffii", "reviews": "Ilaalcha"
+  },
+  "hero": {
+    "title": "Nyaata Haaraa Balbala Keessanitti Fidu",
+    "subtitle": "Meeshaalee qulqullina qabu kumaatama keessaa gatii gaariitiin bitadhaa.",
+    "shopNow": "Amma Bitu", "viewOffers": "Gurgurtaa Ilaaluu"
+  },
+  "common": {
+    "addToCart": "Basketitti Ida'i", "viewDetails": "Bal'inaan Ilaaluu", "search": "Barbaadi",
+    "loading": "Fe'aa jira...", "noResults": "Bu'aan hin argamne", "price": "Gatii",
+    "discount": "Hir'ina", "rating": "Sadarkaa", "stock": "Kuusaa keessa jira",
+    "outOfStock": "Kuusaan dhumee", "qty": "Baay'ina", "remove": "Haqi",
+    "checkout": "Kaffaltii", "total": "Waliigala", "continueShopping": "Bituu itti fufi",
+    "emptyCart": "Basketiin kee duwwaadha", "addWishlist": "Fedhiitti Ida'i",
+    "removeWishlist": "Fedhii keessaa Haqi", "off": "Hir'inaa", "featured": "Addaan Baafame",
+    "todaysDeal": "Dhimma har'aa", "viewAll": "Hunda Ilaaluu", "backToTop": "Olitti deebi'i",
+    "darkMode": "Haala Dukkana", "lightMode": "Haala Iftaa", "language": "Afaan",
+    "submit": "Dhiyeessi", "cancel": "Haqi", "save": "Kuusi", "delete": "Balleessi",
+    "edit": "Sirreessi", "add": "Ida'i", "update": "Haaromsi", "close": "Cufii",
+    "status": "Haala", "date": "Guyyaa", "name": "Maqaa", "email": "Imeelii",
+    "phone": "Bilbila", "address": "Teessoo", "notes": "Yaada",
+    "paymentMethod": "Mala Kaffalii", "orderPlaced": "Ajajni milkaa'inaan kaa'ame!",
+    "required": "Dirreen kun barbaachisaadha"
+  },
+  "footer": {
+    "rights": "Mirgi seeraan eegame.", "quickLinks": "Hidhannoo Ariifataa",
+    "contact": "Nu Quunnamaa", "newsletter": "Gaazexaa",
+    "newsletterText": "Dhimmalee addaa fi haaroomsi argachuuf galmeessi.",
+    "subscribe": "Galmeessi", "emailPlaceholder": "Teessoo imeeliikee"
+  }
+}

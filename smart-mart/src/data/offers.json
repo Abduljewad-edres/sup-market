@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "type": "weekly",
+    "title": "Weekly Deal",
+    "titleAm": "የሳምንቱ ቅናሽ",
+    "titleOr": "Dhimma torbee",
+    "productId": 1,
+    "discount": 25,
+    "endDate": "2026-08-07"
+  },
+  {
+    "id": 2,
+    "type": "bogo",
+    "title": "Buy One Get One",
+    "titleAm": "አንድ ግዙ አንድ ይዙ",
+    "titleOr": "Tokko bitu tokko argadhu",
+    "productId": 3,
+    "discount": 50,
+    "endDate": "2026-08-03"
+  },
+  {
+    "id": 3,
+    "type": "flash",
+    "title": "Flash Sale",
+    "titleAm": "ፍጥነት ሽያጭ",
+    "titleOr": "Gurgurtaa ariifataa",
+    "productId": 6,
+    "discount": 30,
+    "endDate": "2026-08-01"
+  },
+  {
+    "id": 4,
+    "type": "weekly",
+    "title": "Weekly Deal",
+    "titleAm": "የሳምንቱ ቅናሽ",
+    "titleOr": "Dhimma torbee",
+    "productId": 4,
+    "discount": 20,
+    "endDate": "2026-08-07"
+  }
+]

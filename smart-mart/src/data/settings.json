@@ -1,0 +1,21 @@
+{
+  "storeName": "Smart Mart",
+  "storeNameAm": "ስማርት ማርት",
+  "tagline": "Fresh. Fast. Affordable.",
+  "taglineAm": "ትኩስ። ፈጣን። ተቀጻጻሪ።",
+  "phone": "+251 996 355 393",
+  "email": "abduljewad@gmail.com",
+  "address": "merkato, jimma, Ethiopia",
+  "workingHours": "Mon-Sun: 7:00 AM – 10:00 PM",
+  "socialMedia": {
+    "facebook": "https://facebook.com",
+    "instagram": "https://instagram.com",
+    "telegram": "https://@Abdi83o",
+    "twitter": "https://twitter.com"
+  },
+  "branches": [
+    { "name": "merkato", "address": "merkato, jima", "phone": "+251996355393" },
+    { "name": "frenj-arada", "address": "f-arada, jima", "phone": "+251996355393" },
+    { "name": "kera Branch", "address": "main Road, jima", "phone": "+2519996355393" }
+  ]
+}
