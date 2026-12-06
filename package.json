@@ -1,0 +1,13 @@
+{
+  "name": "smart-mart-workspace",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "render-build": "npm --prefix smart-mart run render-build",
+    "build": "npm --prefix smart-mart run render-build",
+    "start": "npm --prefix smart-mart start",
+    "seed": "npm --prefix smart-mart run seed"
+  }
+}

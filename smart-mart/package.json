@@ -3,9 +3,15 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "render-build": "npm install --include=dev && npm run build && npm --prefix backend install --omit=dev",
+    "start": "npm --prefix backend start",
+    "seed": "npm --prefix backend run seed",
     "lint": "eslint .",
     "preview": "vite preview"
   },

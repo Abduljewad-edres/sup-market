@@ -5,7 +5,9 @@ import fallbackOrders from '../data/orders.json'
 import fallbackReviews from '../data/reviews.json'
 import fallbackSettings from '../data/settings.json'
 
-const BASE = '/api'
+const BASE = import.meta.env.VITE_API_URL
+  ? `${import.meta.env.VITE_API_URL.replace(/\/$/, '')}/api`
+  : '/api'
 
 async function request(method, path, body = null, token = null) {
   const headers = { 'Content-Type': 'application/json' }
