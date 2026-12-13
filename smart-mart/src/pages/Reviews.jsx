@@ -41,8 +41,8 @@ export default function Reviews() {
   return (
     <div className="section">
       <div className="container">
-        <div className="flex-between" style={{ marginBottom: '2rem' }}>
-          <SectionHeader title="Customer Reviews" subtitle="See what our customers think about SmartMart" />
+        <div className="section-heading-row" style={{ marginBottom: '2rem' }}>
+          <SectionHeader title="Customer Reviews" subtitle="See what our customers think about SmartMart" center={false} />
           <button className="btn btn-primary btn-sm" onClick={() => setShowForm(f => !f)}>
             {showForm ? 'Cancel' : '✍️ Write a Review'}
           </button>

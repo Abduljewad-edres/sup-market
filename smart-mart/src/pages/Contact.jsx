@@ -96,7 +96,7 @@ export default function Contact() {
           </div>
 
           {/* Form */}
-          <form onSubmit={handleSubmit} className="card contact-form" style={{ padding: '2rem' }}>
+          <form onSubmit={handleSubmit} className="card contact-form">
             <h3 style={{ marginBottom: '1.5rem' }}>Send a Message</h3>
 
             <div className="form-group">

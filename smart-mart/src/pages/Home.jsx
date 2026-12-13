@@ -332,7 +332,7 @@ export default function Home() {
       {featured.length > 0 && (
         <section className="section" style={{ background: 'var(--bg2)' }}>
           <div className="container">
-            <div className="flex-between" style={{ marginBottom: '1.5rem' }}>
+            <div className="section-heading-row">
               <div>
                 <h2 className="section-title">Featured Products</h2>
                 <p className="section-sub">Handpicked just for you</p>
@@ -352,7 +352,7 @@ export default function Home() {
       {deals.length > 0 && (
         <section className="section">
           <div className="container">
-            <div className="flex-between" style={{ marginBottom: '1.5rem' }}>
+            <div className="section-heading-row">
               <div>
                 <h2 className="section-title">🔥 {t('common.todaysDeal')}</h2>
                 <p className="section-sub">Limited time offers</p>
@@ -378,38 +378,23 @@ export default function Home() {
             Enter your unique order tracking number to check fulfillment and real-time delivery status.
           </p>
           <form
+            className="home-track-form"
             onSubmit={(e) => {
               e.preventDefault()
               if (!homeTrackingInput.trim()) return
               navigate(`/track?number=${encodeURIComponent(homeTrackingInput.trim())}`)
             }}
-            style={{
-              display: 'flex',
-              gap: '0.75rem',
-              background: 'var(--card)',
-              padding: '0.6rem 0.6rem 0.6rem 1.25rem',
-              borderRadius: '99px',
-              border: '1.5px solid var(--border)',
-              boxShadow: 'var(--shadow-md)',
-              alignItems: 'center'
-            }}
           >
-            <FiSearch style={{ color: 'var(--text3)', fontSize: '1.25rem', flexShrink: 0 }} />
-            <input
-              type="text"
-              value={homeTrackingInput}
-              onChange={(e) => setHomeTrackingInput(e.target.value)}
-              placeholder="Enter unique tracking code (e.g. SM-12345)..."
-              style={{
-                flex: 1,
-                border: 'none',
-                background: 'transparent',
-                outline: 'none',
-                fontSize: '1rem',
-                color: 'var(--text)'
-              }}
-            />
-            <button type="submit" className="btn btn-primary" style={{ borderRadius: '99px', padding: '0.65rem 1.75rem' }}>
+            <div className="home-track-input-wrap">
+              <FiSearch style={{ color: 'var(--text3)', fontSize: '1.25rem', flexShrink: 0 }} />
+              <input
+                type="text"
+                value={homeTrackingInput}
+                onChange={(e) => setHomeTrackingInput(e.target.value)}
+                placeholder="Enter unique tracking code (e.g. SM-12345)..."
+              />
+            </div>
+            <button type="submit" className="btn btn-primary home-track-btn">
               Track Now
             </button>
           </form>

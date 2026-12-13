@@ -105,19 +105,11 @@ export default function Checkout() {
           </p>
 
           {/* Tracking Number Card */}
-          <div style={{
-            background: 'var(--bg2)',
-            border: '2px dashed var(--primary)',
-            borderRadius: '1rem',
-            padding: '1.75rem 2.5rem',
-            textAlign: 'center',
-            maxWidth: '480px',
-            width: '100%'
-          }}>
+          <div className="tracking-code-card">
             <p className="text-muted text-xs uppercase" style={{ letterSpacing: '0.05em', fontWeight: 600, marginBottom: '0.4rem' }}>
               Your Unique Tracking Code
             </p>
-            <h2 style={{ color: 'var(--primary)', letterSpacing: '0.12em', fontSize: '2.25rem', fontFamily: 'monospace' }}>
+            <h2 className="tracking-code-value">
               {trackingNumber}
             </h2>
             <p className="text-xs text-muted" style={{ marginTop: '0.5rem' }}>
@@ -152,7 +144,7 @@ export default function Checkout() {
 
         <div className="checkout-layout">
           {/* Form */}
-          <form onSubmit={handleSubmit} className="checkout-form card" style={{ padding: '2rem' }}>
+          <form onSubmit={handleSubmit} className="checkout-form card">
             <h3 style={{ marginBottom: '1.5rem' }}>Delivery Information</h3>
 
             <div className="form-group">
@@ -254,15 +246,7 @@ export default function Checkout() {
                   />
                 </label>
               ) : (
-                <div style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '1rem',
-                  padding: '0.75rem 1rem',
-                  background: 'var(--card)',
-                  border: '1px solid var(--border)',
-                  borderRadius: 'var(--radius-sm)'
-                }}>
+                <div className="receipt-preview-row">
                   <img
                     src={receipt}
                     alt="Receipt preview"

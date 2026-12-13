@@ -168,7 +168,7 @@ export default function Dashboard() {
           <h2 className="admin-page-title" style={{ marginBottom: '0.25rem' }}>Dashboard Overview</h2>
           <p className="text-muted text-sm">Welcome to your SmartMart operations & analytics center</p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex gap-2 flex-wrap">
           <button
             className="btn btn-outline btn-sm"
             onClick={handleRefresh}

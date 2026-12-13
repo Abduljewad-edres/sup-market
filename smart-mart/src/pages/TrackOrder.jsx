@@ -95,19 +95,19 @@ export default function TrackOrder() {
         />
 
         {/* Tracking Input Card */}
-        <div className="card" style={{ padding: '2rem', marginBottom: '2rem' }}>
+        <div className="card track-card" style={{ marginBottom: '2rem' }}>
           <form
+            className="track-search-form"
             onSubmit={(e) => {
               e.preventDefault()
               handleSearch()
             }}
-            style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}
           >
-            <div style={{ flex: 1, minWidth: '240px', position: 'relative' }}>
+            <div className="track-search-input-wrap">
               <input
                 type="text"
                 className="form-input"
-                style={{ fontSize: '1.05rem', padding: '0.85rem 1rem 0.85rem 2.75rem' }}
+                style={{ fontSize: '1rem', padding: '0.85rem 1rem 0.85rem 2.75rem' }}
                 value={trackingInput}
                 onChange={(e) => setTrackingInput(e.target.value)}
                 placeholder="Enter tracking code (e.g. SM-12345 or ORD-001)"
@@ -126,9 +126,8 @@ export default function TrackOrder() {
             </div>
             <button
               type="submit"
-              className="btn btn-primary btn-lg"
+              className="btn btn-primary btn-lg track-search-btn"
               disabled={loading}
-              style={{ minWidth: '150px' }}
             >
               {loading ? 'Tracking...' : 'Track Order'}
             </button>
@@ -137,7 +136,7 @@ export default function TrackOrder() {
 
         {/* Result Area */}
         {order && (
-          <div className="card" style={{ padding: '2rem', animation: 'fadeIn 0.3s ease' }}>
+          <div className="card track-card" style={{ animation: 'fadeIn 0.3s ease' }}>
             {/* Header with Tracking and Status */}
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem', borderBottom: '1px solid var(--border)', paddingBottom: '1.5rem', marginBottom: '1.5rem' }}>
               <div>
@@ -176,7 +175,7 @@ export default function TrackOrder() {
               </div>
             ) : (
               <div style={{ margin: '2rem 0 2.5rem' }}>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '0.5rem', position: 'relative' }}>
+                <div className="track-stepper">
                   {STATUS_STEPS.map((step, idx) => {
                     const isPassed = idx <= currentStep
                     const isCurrent = idx === currentStep

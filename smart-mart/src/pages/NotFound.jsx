@@ -23,7 +23,7 @@ export default function NotFound() {
           <p className="text-muted" style={{ marginBottom: '2rem' }}>
             Oops! The page you're looking for doesn't exist.
           </p>
-          <div className="flex gap-2" style={{ justifyContent: 'center' }}>
+          <div className="flex gap-2 flex-wrap" style={{ justifyContent: 'center' }}>
             <Link to="/" className="btn btn-primary btn-lg">Go to Home</Link>
             <Link to="/products" className="btn btn-outline btn-lg">Browse Products</Link>
           </div>
